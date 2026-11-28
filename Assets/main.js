@@ -58,7 +58,7 @@ document.getElementById('backToTop')?.addEventListener('click', () => {
 
 // ===== TYPING ANIMATION =====
 function typeText() {
-  const text = 'Network Security Engineer & Programmer';
+  const text = 'IT Support Engineer & Programmer';
   const el = document.getElementById('typedText');
   if (!el) return;
   let i = 0;
